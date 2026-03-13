@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Этот файл используется процессом публикации или упаковки вашего веб-проекта. Можно настроить поведение этого процесса,
+изменив этот файл MSBuild. Подробности см. на странице https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project>
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <EncryptedPassword>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA6iHyCXh8gE2P45R86AuCGQAAAAACAAAAAAAQZgAAAAEAACAAAACuiKrv461dgns0MLkm2npCEAVDRBB9fp/tuBTcYBOpZgAAAAAOgAAAAAIAACAAAACI7lPJ18WTXEh+SQEXXVmm6L90gyu/CUxxY42bV39D9oAAAABQ1g1DUm7iu6SoCqXOKr3SKM5flLupMu2a7Jr/Zz6sUHiDxODqIql4B75d3AWmbNWxEzrd59kafZDC/5J+PrIHJLFVmRg2hPvxRnROwzgGf9iHYxPoR+jxK/AxMlG1lpjhplqy2mFRyBHVu2ZdlD0Q9+6XloZsoZUFvR+fv2OxGUAAAAAICMRuEPizZBVxPETGTRG0Op7o1L9p0GQdU957hKgfgJuiimfKYBRJVuyBbde9MH4FGyy76Ji0XFqJcaGkNP9D</EncryptedPassword>
+    <History>True|2026-01-12T13:07:55.8863680Z;</History>
+  </PropertyGroup>
+</Project>

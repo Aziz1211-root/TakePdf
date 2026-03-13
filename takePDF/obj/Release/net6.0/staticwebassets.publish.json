@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "Hash": "Gulo/gO7dxAUb8sHcU3+gNlDsvWAp4gVlLApzlm5CXA=",
+  "Source": "takePDF",
+  "BasePath": "_content/takePDF",
+  "Mode": "Default",
+  "ManifestType": "Publish",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "takePDF\\wwwroot",
+      "Source": "takePDF",
+      "ContentRoot": "D:\\cargo\\takePDF\\takePDF\\wwwroot\\",
+      "BasePath": "_content/takePDF",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\cargo\\takePDF\\takePDF\\wwwroot\\data\\~$doom.xlsx",
+      "SourceId": "takePDF",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\cargo\\takePDF\\takePDF\\wwwroot\\",
+      "BasePath": "_content/takePDF",
+      "RelativePath": "data/~$doom.xlsx",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\data\\~$doom.xlsx"
+    },
+    {
+      "Identity": "D:\\cargo\\takePDF\\takePDF\\wwwroot\\data\\~$doom2.xlsx",
+      "SourceId": "takePDF",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\cargo\\takePDF\\takePDF\\wwwroot\\",
+      "BasePath": "_content/takePDF",
+      "RelativePath": "data/~$doom2.xlsx",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\data\\~$doom2.xlsx"
+    },
+    {
+      "Identity": "D:\\cargo\\takePDF\\takePDF\\wwwroot\\data\\doom.xlsx",
+      "SourceId": "takePDF",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\cargo\\takePDF\\takePDF\\wwwroot\\",
+      "BasePath": "_content/takePDF",
+      "RelativePath": "data/doom.xlsx",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\data\\doom.xlsx"
+    },
+    {
+      "Identity": "D:\\cargo\\takePDF\\takePDF\\wwwroot\\data\\doom2.xlsx",
+      "SourceId": "takePDF",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\cargo\\takePDF\\takePDF\\wwwroot\\",
+      "BasePath": "_content/takePDF",
+      "RelativePath": "data/doom2.xlsx",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\data\\doom2.xlsx"
+    }
+  ]
+}
